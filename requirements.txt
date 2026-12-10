@@ -1,0 +1,25 @@
+# -*- coding: utf-8 -*-
+# =============================================================================
+# LookBack
+# © 2026 Тимур Каленик (Timur Kalenik Corporation) <timurkalenik950@gmail.com>
+# автор: Тимур Каленик. усі права захищено.
+#
+# проєкт зроблений для конкурсу МАН. код відкритий щоб журі могло подивитись
+# і оцінити. копіювати, поширювати, міняти і використовувати код (весь або
+# частинами) без письмової згоди автора і без вказання авторства не можна.
+# повні умови в файлі LICENSE, не забути його покласти поруч
+# =============================================================================
+
+customtkinter
+opencv-python
+pillow
+requests
+fpdf2
+tkinterdnd2
+pytest
+av
+plyer
+winotify; sys_platform == "win32"
+pyobjc-framework-UserNotifications; sys_platform == "darwin"
+
+# © 2026 Тимур Каленик (Timur Kalenik Corporation) — timurkalenik950@gmail.com

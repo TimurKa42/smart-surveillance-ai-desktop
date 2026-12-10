@@ -1,0 +1,52 @@
+# ключі, не забути що їх ніколи не публікувати
+../.env
+embedded_key.py
+scripts/embedded_key.py
+
+# скріншоти і логи, їх створює сама програма, щоб не забути не пушити
+screenshots/
+logs/
+
+# збірка, діст і білд не беру в гіт
+dist/
+build/
+
+# пайтон кеш і тестовий кеш, не забути його
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# венв, віртуальне оточення, щоб не забути
+.venv/
+.venv*/
+
+# папка айді-і і системний файл мака
+.idea/
+.DS_Store
+
+mobile/embedded_key.py.env
+*.env
+settings.json
+scripts/settings.json
+
+# віртуалки, збірки, кеш — не пушити *щоб не забути*
+.venv*/
+venv/
+build/
+dist/
+scripts/build/
+scripts/dist/
+__pycache__/
+*.pyc
+logs/
+*.log
+.DS_Store
+.idea/
+
+# мобілка в окремому репо, бекапи й архіви не пушити
+mobile/
+backup_*/
+*.bak
+*.zip
+Apply.py
+desktop_vs_mobile_report.txt
