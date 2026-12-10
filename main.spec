@@ -28,7 +28,7 @@ BASE = SPECPATH
 
 # беру версію з пайпроджект.томл, щоб вона була в одному місці
 # якщо файлу нема, ставлю 1.0, щоб збірка не впала
-APP_VERSION = "1.0"
+APP_VERSION = "1.0.0"
 try:
     with open(os.path.join(BASE, "pyproject.toml"), "rb") as f:
         APP_VERSION = tomllib.load(f)["project"]["version"]
