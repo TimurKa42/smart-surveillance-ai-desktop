@@ -5,7 +5,7 @@
 [project]
 # назва пакета малими літерами, так хоче сетаптулс
 name = "lookback"
-version = "1.0"
+version = "1.0.0"
 description = "LookBack — пошук людини/об'єкта на відео за текстовим описом (проєкт для МАН)"
 readme = "README.md"
 authors = [{ name = "Тимур Каленик", email = "timurkalenik950@gmail.com" }]
